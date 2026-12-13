@@ -139,102 +139,76 @@ Semua yang ada di bawah judul ini adalah isianmu, dan hanya bagian ini yang dipe
 
 ### 5.1 Jalur yang dipilih
 
-`<isi: A (narasumber) atau B (transaksi)>`
+`A Narasumber`
 
 ### 5.2 Sumber dan izin
 
-`<isi: dari mana data didapat, kapan secara relatif (misalnya PTS−4), bagaimana caranya, izin yang diberikan>`
+`Data diperoleh melalui wawancara langsung secara tatap muka dengan tiga narasumber, yaitu pemilik warung (N1), penjaga/kasir (N2), dan pembeli (N3). Wawancara dilakukan pada 8 Desember 2026. Seluruh narasumber telah memberikan izin secara lisan untuk menggunakan jawaban wawancara sebagai data tugas kuliah. Identitas pribadi narasumber tidak dicantumkan.`
 
-### 5.3A Narasumber (hapus bagian ini kalau memakai Jalur B)
+### 5.3A Narasumber 
 
 #### N1
 
 | | |
 |---|---|
-| Peran | `<isi: misalnya pemilik, karyawan, pelanggan tetap>` |
-| Hubungan dengan kasus | `<isi: jenis usahanya dan kenapa relevan dengan kasusmu>` |
-| Cara dan lama | `<isi: tatap muka / telepon / chat, berapa menit>` |
-| Izin | `<isi: ya (lisan) / ya (tertulis di chat)>` |
+| Peran | `pemilik warung` |
+| Hubungan dengan kasus | `Sama-sama mengelola warung nasi dan masih manual untuk mencatat penjualan` |
+| Cara dan lama | `tatap muka selama sekitar 15 menit` |
+| Izin | `assalamualaikum bu, saya izin untuk wawancara sebentar untuk kegiatan kampus mengenai warteg bapak ibu` |
 
 | No | Pertanyaan | Jawaban ringkas |
 |---|---|---|
-| 1 | `<isi>` | `<isi>` |
-| 2 | `<isi>` | `<isi>` |
-| 3 | `<isi>` | `<isi>` |
-| 4 | `<isi>` | `<isi>` |
-| 5 | `<isi>` | `<isi>` |
+| 1 | `Selama ini gimana cara ibu mencatatan penjualan?` | `Saya memperhatikan bahan yang habis. Untuk sayuran, pembelian dilakukan setiap hari, sedangkan daging dibeli setiap minggu.` |
+| 2 | `Kira-kira gimana cara ibu tahu penjualan harian dapat berapa atau omset hariannya kira-kira berapa?` | `Saya belum mengetahui jumlah omzet harian secara pasti. Perkiraannya hampir Rp1 juta, tetapi biasanya saya menghitung pemasukan dan pengeluaran bahan secara mingguan.` |
+| 3 | `Apa ibu pernah susah atau punya kendala dalam mencatat penjualan harian?` | `Untuk mengetahui hasil penjualan, saya biasanya membandingkan pengeluaran bahan dengan hasil penjualan hari itu. Namun, yang dicatat hanya nominalnya saja.` |
+| 4 | `Bagaimana ibu tau menu mana yang paling sering dibeli oleh pelanggan ibu?` | `Menu yang paling sering dibeli biasanya telur dadar dan orek basah. Sementara itu, pilihan lauk lainnya bergantung pada selera masing-masing pelanggan.` |
+| 5 | `Kalau misal ibu punya aplikasi untuk kasir, fitur apa yang ibu mau untuk membantu ibu mengelola warung?` | `Saya ingin aplikasi kasir yang menyediakan daftar menu lauk. Saya juga berharap pembayaran melalui QRIS dapat dilakukan.` |
 
-Kutipan langsung: "`<isi>`"
+Kutipan langsung: "`Kalau untuk penjualan harian biasanya ibu hitung dari Pengeluaran bahan dikurang sama hasil penjualan hari ini, yang dicatat cuma nominal aja.`"
 
 #### N2
 
 | | |
 |---|---|
-| Peran | `<isi>` |
-| Hubungan dengan kasus | `<isi>` |
-| Cara dan lama | `<isi>` |
-| Izin | `<isi>` |
+| Peran | `Penjaga/kasir` |
+| Hubungan dengan kasus | `Terlibat dalam melayani pelanggan, menghitung pembayaran, dan membantu kegiatan penjualan warung` |
+| Cara dan lama | `Dengan melakukan wawancara langsung pada 8 Desember 2026` |
+| Izin | `assalamualaikum pak, saya izin untuk wawancara sebentar untuk kegiatan kampus mengenai warteg bapak dan ibu` |
 
 | No | Pertanyaan | Jawaban ringkas |
 |---|---|---|
-| 1 | `<isi>` | `<isi>` |
-| 2 | `<isi>` | `<isi>` |
-| 3 | `<isi>` | `<isi>` |
-| 4 | `<isi>` | `<isi>` |
-| 5 | `<isi>` | `<isi>` |
+| 1 | `Ketika menjaga warung, bagaimana biasanya Anda mencatat pesanan dan lauk yang dipilih pelanggan?` | `Pelanggan biasanya menyebutkan nasi dan lauk yang dipilih. Saya kemudian mencatat pesanannya di kertas atau nota sebelum menyiapkan pesanan tersebut.` |
+| 2 | `Bagaimana cara Anda menghitung total harga makanan ketika pelanggan membeli beberapa lauk?` | `Saya menjumlahkan harga nasi dan setiap lauk yang dipilih pelanggan untuk mengetahui total pembayaran. Penghitungan dilakukan secara manual atau dengan bantuan kalkulator.` |
+| 3 | `Apakah pernah terjadi kesalahan atau kebingungan saat menghitung total pembayaran pelanggan? Bisa ceritakan contohnya?` | `Ketika warung sedang ramai, terkadang saya mengalami kesalahan dalam mencatat pesanan atau menghitung pembayaran. Contohnya, ada lauk yang terlewat sehingga saya perlu memeriksa dan menghitung ulang pesanan.` |
+| 4 | `Bagaimana biasanya Anda menghitung dan memberikan uang kembalian kepada pelanggan?` | `Saya menghitung uang kembalian dengan mengurangi uang yang dibayarkan pelanggan dengan total harga makanan. Penghitungan dilakukan secara manual dan terkadang menggunakan kalkulator.` |
+| 5 | `Setelah selesai menjaga warung, bagaimana Anda menyampaikan atau mencatat hasil penjualan kepada pemilik?` | `Setelah selesai menjaga warung, saya menyampaikan hasil penjualan kepada pemilik berdasarkan uang yang terkumpul dan catatan transaksi. Rekapitulasi masih dilakukan secara sederhana dan belum merinci penjualan setiap menu.` |
 
-Kutipan langsung: "`<isi>`"
+Kutipan langsung: "`Biasanya pelanggan menyebutkan lauk yang diambil, nanti saya catat di kertas atau nota`"
 
 #### N3
 
 | | |
 |---|---|
-| Peran | `<isi>` |
-| Hubungan dengan kasus | `<isi>` |
-| Cara dan lama | `<isi>` |
-| Izin | `<isi>` |
+| Peran | `Pembeli` |
+| Hubungan dengan kasus | `Melakukan proses pemilihan lauk dan melakukan pembayaran` |
+| Cara dan lama | `Dengan melakukan wawancara langsung pada 8 Desember 2026` |
+| Izin | `selamat sore mas, saya boleh izin melakukan wawancara sebentar untuk kegiatan kampus mengenai pembelian di warteg ini?` |
 
 | No | Pertanyaan | Jawaban ringkas |
 |---|---|---|
-| 1 | `<isi>` | `<isi>` |
-| 2 | `<isi>` | `<isi>` |
-| 3 | `<isi>` | `<isi>` |
-| 4 | `<isi>` | `<isi>` |
-| 5 | `<isi>` | `<isi>` |
+| 1 | `Ketika membeli makanan di warteg ini, bagaimana biasanya Anda memilih lauk yang ingin dibeli?` | `Saya melihat lauk yang tersedia di etalase, memilih beberapa lauk sesuai selera, lalu menyampaikan pilihan tersebut kepada penjaga warung.` |
+| 2 | `Bagaimana Anda mengetahui total harga makanan setelah memilih beberapa lauk?` | `Setelah memilih nasi dan lauk, saya menunggu penjaga warung menghitung total harganya. Setelah itu, penjaga warung memberi tahu jumlah yang harus saya bayar.` |
+| 3 | `Pernahkah Anda mengalami proses penghitungan harga yang cukup lama ketika membeli makanan? Bisa ceritakan pengalaman tersebut?` | `Pernah, terutama ketika warung sedang ramai. Saya harus menunggu penjaga warung menghitung harga setiap lauk yang saya pilih sebelum mengetahui total pembayaran.` |
+| 4 | `Ketika membayar dengan uang tunai, bagaimana proses Anda menerima uang kembalian dari penjaga warung?` | `Saya menyerahkan uang tunai kepada penjaga warung, kemudian menunggu penjaga menghitung uang kembalian berdasarkan total harga makanan yang saya beli.` |
+| 5 | `Pernahkah Anda mengalami kesalahan dalam perhitungan harga atau uang kembalian saat membeli makanan? Bisa ceritakan kejadiannya?` | `Saya pernah memastikan kembali jumlah pembayaran dan uang kembalian yang diterima, terutama ketika warung sedang ramai karena khawatir terjadi kesalahan perhitungan.` |
 
-Kutipan langsung: "`<isi>`"
+Kutipan langsung: "`Pernah, apalagi pas lagi ramai. Saya terkadang harus menunggu penjaga warung menghitung harga setiap lauk yang saya pilih sebelum mengetahui total pembayaran`"
 
-### 5.3B Transaksi (hapus bagian ini kalau memakai Jalur A)
-
-Ganti judul kolom sesuai kasusmu. Minimal 5 kolom; tambah kolom kalau perlu.
-
-| Kode | `<kolom 1>` | `<kolom 2>` | `<kolom 3>` | `<kolom 4>` | `<kolom 5>` |
-|---|---|---|---|---|---|
-| T01 | | | | | |
-| T02 | | | | | |
-| T03 | | | | | |
-| T04 | | | | | |
-| T05 | | | | | |
-| T06 | | | | | |
-| T07 | | | | | |
-| T08 | | | | | |
-| T09 | | | | | |
-| T10 | | | | | |
-| T11 | | | | | |
-| T12 | | | | | |
-| T13 | | | | | |
-| T14 | | | | | |
-| T15 | | | | | |
-| T16 | | | | | |
-| T17 | | | | | |
-| T18 | | | | | |
-| T19 | | | | | |
-| T20 | | | | | |
 
 ### 5.4 Temuan awal
 
 | Kode | Temuan | Bukti |
 |---|---|---|
-| TA1 | `<isi>` | `<isi: kode N atau T>` |
-| TA2 | `<isi>` | `<isi>` |
-| TA3 | `<isi>` | `<isi>` |
+| TA1 | `Pemilik belum memiliki pencatatan penjualan harian secara terperinci` | `N1` |
+| TA2 | `Pemilik memperkirakan omzet harian mendekati Rp1 juta, tetapi tidak mengetahui angka pastinya` | `N1` |
+| TA3 | `Pembelian bahan memiliki periode berbeda: sayuran harian dan daging mingguan` | `N1` |

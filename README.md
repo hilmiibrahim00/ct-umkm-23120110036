@@ -1,4 +1,4 @@
-# `<isi: nama UMKM>`: `<isi: judul singkat solusi, misalnya "Tiket Servis Digital">`
+# `Warteg Adi`: `POS/Kasir`
 
 > [!IMPORTANT]
 > **Isi saat kickoff, lalu jadikan commit pertama kamu.** Bagian yang wajib terisi di commit pertama: **1. Identitas**, **2. Kasus**, dan **3. Data lapangan** (kolom "Rencana" saja). Hapus setiap teks `<isi: ...>` seutuhnya (termasuk tanda `< >`), lalu tulis isianmu sendiri di tempatnya. Bagian lain diisi bertahap sesuai minggu di **Timeline**.
@@ -12,7 +12,7 @@ Repo ini harus **Public** dengan nama `ct-umkm-<NIM>`, supaya dosen bisa membuka
 | | |
 |---|---|
 | NIM | `23120110036` |
-| Nama panggilan (opsional) | `<isi: boleh dikosongkan>` |
+| Nama panggilan (opsional) | `Hilmi` |
 | Repo | `https://github.com/hilmiibrahim0/ct-umkm-23120110036` |
 
 ## 2. Kasus
@@ -24,7 +24,7 @@ Salin dari bank studi kasus, lalu tulis ulang masalahnya dengan kalimatmu sendir
 | Nomor kasus | `15` |
 | Jenis UMKM | `Warteg` |
 | Kelompok kasus | `Kasir/POS` |
-| Masalah utama (bank kasus) | `Kasir menghitung lauk satu per satu, rekap harian tidak ada>` |
+| Masalah utama (bank kasus) | `Kasir menghitung lauk satu per satu, rekap harian tidak ada` |
 | Masalah utama (kalimatku) | `Kasir harus menghitung harga lauk satu per satu saat pelanggan membayar, sementara pemilik warung belum memiliki rekap transaksi harian.` |
 | Tantangan Bonus | `Laporan menu terlaris & jam paling ramai` |
 
@@ -32,13 +32,13 @@ Salin dari bank studi kasus, lalu tulis ulang masalahnya dengan kalimatmu sendir
 
 Pilih satu jalur: **minimal 3 narasumber** atau **minimal 20 data transaksi**. Detail dan contoh ada di [`docs/01-data-lapangan.md`](docs/01-data-lapangan.md).
 
-Jalur yang saya pilih: `<isi: narasumber / transaksi>`
+Jalur yang saya pilih: `narasumber`
 
 | Kode | Siapa (peran, tanpa nama) | Hubungan dengan kasus | Rencana (cara, minggu) | Realisasi |
 |---|---|---|---|---|
-| N1 | `Pemilik Warung` | `Mengelola usaha dan pencatatan penjualan` | `Tatap muka, PTS−4` | `belum` |
-| N2 | `Penjaga warung` | `Melakukan penghitungan harga lauk dan pembayaran` | `Tatap muka dan observasi, PTS−4` | `belum` |
-| N3 | `Pelanggan warung` | `Mengalami proses pemilihan lauk dan pembayaran` | `Wawancara singkat, PTS−4` | `Belum` |
+| N1 | `Pemilik` | `Mengelola usaha dan membutuhkan pencatatan transaksi serta rekap penjualan harian` | `Tatap muka, PTS−4` | `Wawancara selesai` |
+| N2 | `Penjaga/Kasir` | `Menghitung harga lauk dan menerima pembayaran pelanggan` | `Tatap muka, PTS−4` | `Wawancara selesai` |
+| N3 | `Pembeli` | `Melakukan proses pemilihan lauk dan melakukan pembayaran` | `Wawancara singkat, PTS−4` | `Wawancara selesai` |
 
 Kalau memilih jalur transaksi, isi satu baris saja: kode `T`, sumber catatan (misalnya buku nota pemilik), rencana pengambilan, realisasi.
 
@@ -211,7 +211,7 @@ Semua angka adalah **batas bawah** ("minimal"), kecuali durasi video dan ukuran 
 | Tool AI yang saya pakai | `ChatGPT` |
 | Saya pakai untuk | `Membantu memahami konteks tugas lebih detail, membantu membuat checklist alur pengerjaan dan membantu melakukan pnegecekan coding` |
 | Tidak saya pakai untuk | `mengarang jawaban dari narsumber warteg yang dilakukan observasi` |
-| Jumlah entri journal / kesalahan AI ditemukan | `<isi: misalnya 6 entri / 3 kesalahan>` |
+| Jumlah entri journal / kesalahan AI ditemukan | `5 entri / 3 kesalahan>` |
 
 Pernyataan: `saya memahami apa yang perlu di buat dalam repositori ini untuk membuat rancangan sistem POS kasir, sesuai judul yang saya ambil dan bisa dipertanggungjawabkan untuk data yang saya kerjakan`
 

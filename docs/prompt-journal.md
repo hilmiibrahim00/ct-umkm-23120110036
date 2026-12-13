@@ -153,23 +153,101 @@ Semua yang ada di bawah judul ini adalah isianmu, dan hanya bagian ini yang dipe
 
 Salin blok di bawah ini untuk setiap entri. Nomori berurutan (J01, J02, dan seterusnya) dan lanjutkan nomornya di fase PAS.
 
-#### J01 · `<isi: judul singkat>`
+#### J01 · Penyusunan pertanyaan wawancara narasumber
 
-**Tanggal:** `<isi>`, minggu `<isi: misalnya PTS−4>`
+**Tanggal:** 7 Desember 2026, minggu PTS
 
-**Tujuan:** `<isi: apa yang ingin kamu dapatkan dan untuk file mana>`
+**Tujuan:** Membuat daftar pertanyaan wawancara untuk tiga narasumber (N1, N2, dan N3) sebagai bahan pengumpulan data lapangan pada file `docs/01-data-lapangan.md`.
 
 **Prompt:**
 
-> (tool AI: `<isi>`) `<isi: salin persis>`
+> (tool AI: ChatGPT) bantu buat 5 pertanyaan untuk n1, n2 dan n3, dan cari berdasarkan jurnal penelitian terdahulu boleh dari scholar dsb
 
-**Ringkasan jawaban AI:** `<isi: maksimal 5 kalimat>`
+**Ringkasan jawaban AI:** AI membantu menyusun daftar pertanyaan wawancara untuk tiga narasumber (N1, N2, dan N3) dengan mengacu pada kebutuhan penelitian dan referensi penelitian terdahulu. Pertanyaan disesuaikan dengan peran masing-masing narasumber agar informasi yang diperoleh mencakup proses pengelolaan warung, pencatatan pesanan, penghitungan pembayaran, dan pengalaman pelanggan. Hasilnya digunakan sebagai panduan dalam proses pengumpulan data lapangan.
 
-**Penilaian saya:** `<isi: benar / salah / kurang>`
+**Penilaian saya:** benar
 
-**Koreksi & alasan:** `<isi: jawaban yang benar, bukti pemeriksaan, dan file atau commit tempat koreksi dipakai>`
+**Koreksi & alasan:** Tidak ada koreksi karena hasil AI sudah sesuai dengan kebutuhan penyusunan pertanyaan wawancara. Pertanyaan digunakan sebagai panduan setelah disesuaikan dengan peran masing-masing narasumber.
 
-**Pilar CT:** `<isi: Decomposition / Pattern Recognition / Abstraction / Algorithm Design / Evaluation>`
+**Pilar CT:** Pattern Recognition
+
+#### J02 · Pemeriksaan data lapangan sebelum decomposition
+
+**Tanggal:** 10 Desember 2026, minggu PTS
+
+**Tujuan:** Memeriksa apakah data lapangan pada `docs/01-data-lapangan.md` sudah sesuai dan dapat digunakan sebagai bukti untuk setiap cabang dekomposisi pada `docs/02-decomposition.md`.
+
+**Prompt:**
+
+> (tool AI: ChatGPT) Bantu periksa data-lapangan apa sudah sesuai untuk setiap cabang decom agar bisa lanjut ke decom
+
+**Ringkasan jawaban AI:** AI membantu memeriksa kesesuaian hasil wawancara dengan cabang-cabang permasalahan yang akan disusun dalam dekomposisi. Pemeriksaan dilakukan dengan menghubungkan jawaban narasumber N1, N2, dan N3 dengan permasalahan yang relevan.
+
+**Penilaian saya:** benar
+
+**Koreksi & alasan:** AI hanya membantu memeriksa kesesuaian hasil wawancara agar tidak ada yang terlewat
+
+**Pilar CT:** Evaluation
+
+#### J03 · Penyusunan decomposition berdasarkan masalah dan data lapangan
+
+**Tanggal:** 10 Desember 2026, minggu PTS
+
+**Tujuan:** Menyusun dekomposisi masalah berdasarkan permasalahan dan hasil wawancara yang telah dikumpulkan, sekaligus mengidentifikasi bagian-bagian yang perlu diperiksa secara manual sebelum hasil decomposition digunakan.
+
+**Prompt:**
+
+> (tool AI: ChatGPT) buat decom berdasarkan masalah dan data lapangan yang sudah saya kirim, apa saja yang perlu nanti saya cek manual
+
+**Ringkasan jawaban AI:** AI membantu menyusun pohon decomposition berdasarkan masalah utama dan data lapangan. Permasalahan dibagi menjadi tiga cabang, yaitu proses pemilihan lauk oleh pelanggan, penghitungan pembayaran oleh kasir, dan pencatatan penjualan oleh pemilik. AI juga memberikan bagian-bagian yang perlu diperiksa secara manual, terutama kesesuaian setiap cabang dengan hasil wawancara, ketepatan bukti narasumber, hubungan antara submasalah dengan fitur aplikasi, serta kelengkapan struktur dekomposisi.
+
+**Penilaian saya:** salah
+
+**Koreksi & alasan:** Hasil decomposition dari AI masih banyak tidak di isi. Saya sudah melengkapi secara manual datanya . Perbaikan ada pada docs/02-decomposition.md.
+
+**Pilar CT:** Decomposition
+
+#### J04 · Penyusunan Pattern Recognition dan Abstraction
+
+**Tanggal:** 12 Desember 2026, minggu PTS
+
+**Tujuan:** Menyusun dokumen Pattern Recognition dan Abstraction berdasarkan data lapangan, memahami perhitungan pola X dari Y, serta membuat visualisasi pola menggunakan Mermaid.
+
+**Prompt:**
+
+> (tool AI: ChatGPT)
+>
+> **Prompt 1:** lanjut ke 03, disini ada hitungan x dari y dll maksudnya gmn
+>
+> **Prompt 2:** buat mermaid dari isian 5.1 yang sudah saya isi 
+
+**Ringkasan jawaban AI:** AI membantu mengerjakan docs/03-pattern-abstraction.md, menjelaskan maksud perhitungan X dari Y dalam analisis pola, serta membuat diagram Mermaid berdasarkan isian pada bagian 5.1 Pola.
+
+**Penilaian saya:** salah
+
+**Koreksi & alasan:** Ada beberapa bagian mermaid yang perlu di ganti dan AI juga lupa pakai "```" sehingga sempat error
+
+**Pilar CT:** Pattern Recognition / Abstraction
+
+#### J05 · Penyusunan Algorithm Design
+
+**Tanggal:** 13 Desember 2026, minggu PTS
+
+**Tujuan:** Melanjutkan penyusunan dokumen Algorithm Design untuk menjabarkan langkah-langkah penyelesaian setiap fitur POS Warteg ke dalam bentuk algoritma, flowchart, dan pseudocode.
+
+**Prompt:**
+
+> (tool AI: ChatGPT) lanjut sesuai yang saya kirim
+>
+> **Konteks:** Mengunggah dokumen `04-algorithm.md` sebagai bahan pengerjaan lanjutan.
+
+**Ringkasan jawaban AI:** AI membantu melanjutkan pengerjaan dokumen Algorithm Design dengan mengacu pada struktur dan kebutuhan yang terdapat dalam file `04-algorithm.md`. Pembahasan mencakup algoritma fitur FW1 sampai FW4, termasuk langkah-langkah proses, flowchart, dan pseudocode.
+
+**Penilaian saya:** salah
+
+**Koreksi & alasan:** Banyak kesalahan pada mermaidnya dan FW harus di edit manual karena ada beberapa yang salah dan tidak sesuai, data harga juga banyak yang salah dan sudah di ganti manual
+
+**Pilar CT:** Algorithm Design
 
 ### Fase PAS
 

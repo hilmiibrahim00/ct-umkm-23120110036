@@ -128,44 +128,76 @@ Semua yang ada di bawah judul ini adalah isianmu, dan hanya bagian ini yang dipe
 
 | Kode | Pola | Hitungan ("x dari y") | Bukti | Akibat untuk desain |
 |---|---|---|---|---|
-| P1 | `<isi>` | `<isi>` | `<isi: kode N atau T>` | `<isi: FW, atribut, atau aturan>` |
-| P2 | `<isi>` | `<isi>` | `<isi>` | `<isi>` |
-| P3 | `<isi>` | `<isi>` | `<isi>` | `<isi>` |
+| P1 | `Pelanggan memilih lauk yang tersedia di etalase, kemudian menyampaikan pilihannya kepada kasir sebelum melakukan pembayaran.` | `1 dari 1 pelanggan yang diwawancarai` | `N3, pertanyaan 1` | `Aplikasi menyediakan daftar menu lauk yang dapat dipilih oleh kasir saat melayani transaksi (FW1).` |
+| P2 | `Kasir menghitung total pembayaran dengan menjumlahkan harga nasi dan lauk secara manual atau menggunakan kalkulator. Proses penghitungan dapat mengalami kendala ketika warung ramai.` | `1 dari 1 penjaga/kasir yang diwawancarai` | `N2, pertanyaan 2 dan 3` | `Aplikasi menghitung total pembayaran secara otomatis berdasarkan menu yang dipilih (FW2).` |
+| P3 | `Pencatatan penjualan masih sederhana dan belum terperinci berdasarkan menu yang terjual.` | `2 dari 2 narasumber yang berkaitan dengan pencatatan penjualan` | `N1, pertanyaan 3; N2, pertanyaan 5` | `Aplikasi menyimpan data transaksi dan menyediakan rekap penjualan harian untuk membantu pemilik memantau hasil penjualan (FW4).` |
 
 ### 5.2 Model data
 
 Diagram (dianjurkan). Ganti nama entitas dan atribut:
 
 ```mermaid
+
 erDiagram
-    ENTITAS_A ||--o{ ENTITAS_B : "isi hubungan"
-    ENTITAS_A {
-        string kodeA PK
-        string atribut2
-        int atribut3
+    MENU ||--o{ DETAIL_TRANSAKSI : "dipilih dalam"
+    TRANSAKSI ||--|{ DETAIL_TRANSAKSI : "memiliki"
+    MENU {
+        string kodeMenu PK
+        string namaMenu
+        int harga
     }
-    ENTITAS_B {
-        string kodeB PK
-        string kodeA
-        date atribut3
+    TRANSAKSI {
+        string idTransaksi PK
+        date tanggal
+        int total
+        int uangBayar
+        int kembalian
+    }
+    DETAIL_TRANSAKSI {
+        string idDetail PK
+        string idTransaksi FK
+        string kodeMenu FK
+        int jumlah
+        int subtotal
     }
 ```
 
-Hubungan antarentitas (satu kalimat): `<isi>`
+Hubungan antarentitas (satu kalimat): `Satu transaksi memiliki satu atau lebih detail transaksi, sedangkan setiap detail transaksi mengacu pada satu menu. Satu menu dapat muncul dalam banyak detail transaksi.`
 
 | Entitas | Atribut | Tipe | Contoh nilai | Dipakai oleh |
 |---|---|---|---|---|
-| `<isi>` | `<isi>` (PK) | `<isi>` | `<isi>` | `<isi: FW, Bonus, atau pola>` |
-| `<isi>` | `<isi>` | `<isi>` | `<isi>` | `<isi>` |
-| `<isi>` | `<isi>` | `<isi>` | `<isi>` | `<isi>` |
-| `<isi>` | `<isi>` (PK) | `<isi>` | `<isi>` | `<isi>` |
-| `<isi>` | `<isi>` | `<isi>` | `<isi>` | `<isi>` |
-| `<isi>` | `<isi>` | `<isi>` | `<isi>` | `<isi>` |
+| MENU | `kodeMenu` (PK) | Teks | `M001` | FW1, P1 |
+| MENU | `namaMenu` | Teks | `Telur Dadar` | FW1, Bonus |
+| MENU | `harga` | Angka | `10000` (Telur Dadar) | FW2, P2 |
+| TRANSAKSI | `idTransaksi` (PK) | Teks | `TRX001` | FW4 |
+| TRANSAKSI | `tanggal` | Tanggal | `2026-12-13` | FW4, Bonus |
+| TRANSAKSI | `total` | Angka | `18000` | FW2, FW4 |
+| TRANSAKSI | `uangBayar` | Angka | `20000` | FW3 |
+| TRANSAKSI | `kembalian` | Angka | `2000` | FW3 |
+| DETAIL_TRANSAKSI | `idDetail` (PK) | Teks | `DTL001` | FW1, FW4 |
+| DETAIL_TRANSAKSI | `idTransaksi` (FK) | Teks | `TRX001` | FW4 |
+| DETAIL_TRANSAKSI | `kodeMenu` (FK) | Teks | `M001` | FW1, Bonus |
+| DETAIL_TRANSAKSI | `jumlah` | Angka | `2` | FW1, Bonus |
+| DETAIL_TRANSAKSI | `subtotal` | Angka | `10000` (1 Telur Dadar) | FW2, Bonus |
+
+**Contoh data menu dan harga acuan warung:**
+
+| Nama menu | Harga |
+|---|---:|
+| Ayam | Rp12.000 |
+| Ikan | Rp10.000 |
+| Telur | Rp10.000 |
+| Sawi | Rp3.000 |
+| Mie goreng | Rp3.000 |
+| Kangkung | Rp3.000 |
+| Orek | Rp3.000 |
+
+Harga di atas menjadi contoh data pada entitas `MENU`. Setiap jenis masakan dicatat sebagai menu tersendiri.
 
 ### 5.3 Yang sengaja diabaikan
 
 | Hal | Alasan (tunjuk data, pola, atau FW) |
 |---|---|
-| `<isi>` | `<isi>` |
-| `<isi>` | `<isi>` |
-| `<isi>` | `<isi>` |
+| Data pribadi pelanggan seperti nama dan nomor telepon | Tidak ada fitur wajib yang membutuhkan identitas pelanggan. FW1 sampai FW4 berfokus pada pemilihan menu, pembayaran, kembalian, dan rekap transaksi. |
+| Pengelolaan stok bahan baku | Berdasarkan N1 pertanyaan 1, pemilik membeli bahan seperti sayuran setiap hari dan daging setiap minggu. Namun, pemantauan stok bahan baku tidak termasuk dalam ruang lingkup fitur wajib aplikasi. |
+| Integrasi pembayaran QRIS | N1 menyampaikan ketertarikan terhadap pembayaran QRIS pada pertanyaan 5. Namun, integrasi QRIS belum menjadi bagian dari ruang lingkup PTS karena fitur wajib saat ini berfokus pada pencatatan menu, perhitungan pembayaran, kembalian, dan rekap penjualan. |
